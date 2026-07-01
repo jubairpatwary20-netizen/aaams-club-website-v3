@@ -1,0 +1,6 @@
+{
+  "name": "Al-Amin Academy Math & Science Club",
+  "description": "Official website of Al-Amin Academy Math & Science Club (AAAM&S Club), featuring publications, constitution, announcements, executive committee, founder logs, and an admin content management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

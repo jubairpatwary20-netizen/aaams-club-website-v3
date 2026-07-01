@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Clean Minimalism Color System */
+  --color-brand-blue-950: #0f172a; /* Slate 900 */
+  --color-brand-blue-900: #1e293b; /* Slate 800 */
+  --color-brand-blue-800: #334155; /* Slate 700 */
+  --color-brand-blue-700: #475569; /* Slate 600 */
+  --color-brand-blue-600: #0f172a; /* Flat Slate 900 for solid minimal elements */
+  --color-brand-green-600: #0d9488; /* Refined Botanical Teal-600 */
+  --color-brand-green-500: #14b8a6; /* Refined Botanical Teal-500 */
+}
+
+/* Base custom resets */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #fafafa; /* Minimal ultra-light gray page canvas */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Animations & glassmorphism utilities */
+.academic-glass {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(241, 245, 249, 0.9);
+}
+
+.academic-glass-dark {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(51, 65, 85, 0.3);
+}
+
+/* Grid backgrounds for highly refined, minimal blueprint look */
+.science-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.02) 1px, transparent 1px);
+}
+
+.math-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(13, 148, 136, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(13, 148, 136, 0.015) 1px, transparent 1px);
+}
+
+/* Hide scrollbars for sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
